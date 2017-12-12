@@ -28,7 +28,7 @@ The module requires the following events:
 
 This process is done by the MundiPagg support team (request sending a email to [suporte@mundipagg.com](mailto:suporte@mundipagg.com)) or create via our dashboard.
 
-1. Access [the MundiPagg Dashboard](https://dash.mundipagg.com);
+1. Access [MundiPagg Dashboard](https://dash.mundipagg.com);
 2. Choice your store;
 3. Go to **Store Configuration** > **Notification Configuration**
 4. Select **+ ADD** for create a new configuration
