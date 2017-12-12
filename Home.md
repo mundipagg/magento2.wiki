@@ -1,1 +1,5 @@
-Welcome to the magento2 wiki!
+### MundiPagg integration module with Magento 2 wiki!
+
+The intelligence of your payment – Solutions focused on increasing your conversion!
+
+This module is completely **free** and **open-source**!
