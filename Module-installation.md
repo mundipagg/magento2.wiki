@@ -6,7 +6,7 @@ Add the following lines into your composer.json
 ```
 {
 	"require": {
-		"mundipagg/mundipagg-magento2-module":"~1.0.9"
+		"mundipagg/mundipagg-magento2-module":"^1.2"
 	}
 }
 ```
