@@ -30,7 +30,7 @@ This process is done by the MundiPagg support team (request sending a email to [
 
 1. Access [MundiPagg Dashboard](https://dash.mundipagg.com);
 2. Choice your store;
-3. Go to **Store Configuration** > **Notification Configuration**
+3. Go to **Notifications** > **Configuration**
 4. Select **+ ADD** for create a new configuration
 5. Set **url** and check required **events**
 6. Click in **save**
