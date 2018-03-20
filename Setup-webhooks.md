@@ -32,5 +32,5 @@ This process is done by the MundiPagg support team (request sending a email to [
 2. Choice your store;
 3. Go to **Store Configuration** > **Notification Configuration**
 4. Select **+ ADD** for create a new configuration
-5. Set **url** and check required **events** (see [this image](http://oi68.tinypic.com/5z05ue.jpg))
+5. Set **url** and check required **events**
 6. Click in **save**
