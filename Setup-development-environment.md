@@ -20,6 +20,8 @@ Acessando o bash do container criado:
 
 `docker exec -it magento2 bash`
 
-Instalando o módulo:
+**Instalando o módulo:**
 
-`composer require mundipagg/mundipagg-magento2-modulecomposer updatephp bin/magento setup:upgradephp bin/magento setup:di:compile`
+`composer require mundipagg/mundipagg-magento2-module`
+
+`composer updatephp bin/magento setup:upgradephp bin/magento setup:di:compile`
