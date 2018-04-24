@@ -17,6 +17,7 @@
    - [['Boleto' settings]]
    - [[Credit card settings]]
    - [[Installment settings]]
+   - [[Customer configuration]]
 
 4. Order management
    - [[Refunds]]
