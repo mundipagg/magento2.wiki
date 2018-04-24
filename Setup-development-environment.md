@@ -1,9 +1,13 @@
 # CONFIGURAÇÃO DO AMBIENTE
 
 OS: Debian Jessie 8.10
+
 PHP: 7.0.26
+
 Magento: 2.2.2
+
 Apache: 2.4.10
+
 MySQL: 5.7.20
 
 **REPRODUZINDO AMBIENTE (DOCKER)**
