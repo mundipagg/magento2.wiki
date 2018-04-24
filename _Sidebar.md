@@ -8,7 +8,7 @@
    - [[Requirements]]
    - [[Module installation]]
    - [[Setup webhooks]]
-   - [[Setup developer environment]]
+   - [[Setup development environment]]
 
 3. Module configuration
    - [[General settings]]
