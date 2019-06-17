@@ -17,20 +17,28 @@ This fields are required by Mundipagg API for doing proper transactions. See the
 ![Customer Configuration Field Number](https://i.imgur.com/T3w1FSm.png)
 ![Customer Configuration VatId](https://i.imgur.com/Br2sORb.png)
 
+***
+### Module General Settings
+***
 
+You can access Mundipagg Magento Integration Module settings by clicking on **Mundipagg > Payment Methods** item, scroll down to ** Other Payment Methods > Mundipagg** . This is the **General Configuration** screen:
 
+![General Configuration](https://i.imgur.com/LB8WkIU.png)
 
+#### _Module Basic Configuration_ section
 
+* _Enabled_: Enable/disable the module.
 
-# General settings
+#### _Api data_ section
 
-### Global settings
+* _Secret key [production]_: Should be filled with your production secret key, with the format **sk_xxxxxxxxxxxxxxxx**.
+* _Secret key [test]_: Should be filled with your test secret key, with the format **sk_test_xxxxxxxxxxxxxxxx**.
+* _Public key [production]_: Should be filled with your production public key, with the format **pk_xxxxxxxxxxxxxxxx**.
+* _Public key [test]_: Should be filled with your test public key, with the format **pk_test_xxxxxxxxxxxxxxxx**.
 
-**Sandbox Mode Active:** yes or no
+All those keys are provided by Mundipagg.
 
-**Secret Key (Test):** Fill with your secret key
-
-**Public key (Test):** Fill with your public key
+* _Test mode_: enable/disable test mode. In test mode, the test keys will be used to transact. So, if test mode is disabled, the production keys will be used.
 
 
 ### Customer Config
@@ -45,3 +53,8 @@ Fill all following fields with your address field configuration
 
 **District Attribute:** for example: street_4
 
+
+This is the **Cutomer Configuration** screen:
+
+
+![General Configuration](https://i.imgur.com/0lYKa1M.png)
