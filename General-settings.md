@@ -1,3 +1,26 @@
+***
+### Before module configuration
+***
+
+***
+***To protect your store data, we recommend doing the procedures described here in a development environment.***  
+***
+#### Magento Address settings
+
+Before proceeding to module configuration, make sure to set Customer Configuration on your Magento. Access this screen on **System > Configuration**, by clicking on **Customer Configuration** item on left menu. You must set the following configurations, on **Name And Address Options** section:
+
+* _Number of Lines in a Street Address_: Must be **4**.
+* _Show Tax/VAT Number_: Must be **Required**.
+
+This fields are required by Mundipagg API for doing proper transactions. See the example image:
+
+![Customer Configuration VatId](https://imgur.com/Br2sORb)
+![Customer Configuration Field Number](https://imgur.com/T3w1FSm)
+
+
+
+
+
 # General settings
 
 ### Global settings
