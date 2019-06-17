@@ -7,7 +7,7 @@
 ***
 #### Magento Address settings
 
-Before proceeding to module configuration, make sure to set Customer Configuration on your Magento. Access this screen on **System > Configuration**, by clicking on **Customer Configuration** item on left menu. You must set the following configurations, on **Name And Address Options** section:
+Before proceeding to module configuration, make sure to set Customer Configuration on your Magento. Access this screen on **Stores > Configurations**, by clicking on **Customers > Customer Configuration** item on left menu. You must set the following configurations, on **Name And Address Options** section:
 
 * _Number of Lines in a Street Address_: Must be **4**.
 * _Show Tax/VAT Number_: Must be **Required**.
@@ -21,7 +21,7 @@ This fields are required by Mundipagg API for doing proper transactions. See the
 ### Module General Settings
 ***
 
-You can access Mundipagg Magento Integration Module settings by clicking on **Mundipagg > Payment Methods** item, scroll down to ** Other Payment Methods > Mundipagg** . This is the **General Configuration** screen:
+You can access Mundipagg Magento Integration Module settings by clicking on **Mundipagg > Payment Methods** item, scroll down to **Other Payment Methods > Mundipagg** . This is the **General Configuration** screen:
 
 ![General Configuration](https://i.imgur.com/LB8WkIU.png)
 
