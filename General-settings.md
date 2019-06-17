@@ -14,8 +14,9 @@ Before proceeding to module configuration, make sure to set Customer Configurati
 
 This fields are required by Mundipagg API for doing proper transactions. See the example image:
 
-![Customer Configuration VatId](https://imgur.com/Br2sORb)
-![Customer Configuration Field Number](https://imgur.com/T3w1FSm)
+![Customer Configuration Field Number](https://i.imgur.com/T3w1FSm.png)
+![Customer Configuration VatId](https://i.imgur.com/Br2sORb.png)
+
 
 
 
