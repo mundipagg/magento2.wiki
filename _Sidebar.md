@@ -26,7 +26,7 @@
 5. Customer area
    - [[Buy with 'boleto']]
    - [[Buy with credit card]]
-   - [[Buy with credit card + 'boleto']]
+   - [[Buy with credit card and 'boleto']]
    - [[Buy with 2 credit cards]]
    - **Wallet**
        - [[Saving a credit card]]
