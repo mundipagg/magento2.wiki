@@ -20,8 +20,7 @@
    - [[Customer configuration]]
 
 4. Order management
-   - [[Refunds]]
-   - [[Captures]]
+   - [[Captures and Refunds]]
 
 5. Customer area
    - [[Buy with 'boleto']]
