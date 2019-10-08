@@ -71,7 +71,4 @@ Following the settings defined on the last example image, the result will be:
 | 11x| 16%
 | 12x| 18%
 
-* _Hipercard_ brand: will not be accepted.
-* _Diners_ brand: will not be accepted.
-* _Amex_ brand: will not be accepted.
-* _Elo_ brand: will not be accepted.
+* _Cabal_ brand: will not be accepted.
