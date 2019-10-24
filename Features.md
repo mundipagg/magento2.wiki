@@ -8,3 +8,4 @@
 * Customer wallet – Save credit cards;
 * Purchase with 1-click;
 * Cancellation and capture by module;
+* Multiple buyers – Inform a buyer for each form of payment;
