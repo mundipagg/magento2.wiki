@@ -49,9 +49,9 @@ Fill all following fields with your address field configuration
 
 **Number Attribute:** for example: street_2
 
-**Complement Attribute:** for example: street_3
+**District Attribute:** for example: street_3
 
-**District Attribute:** for example: street_4
+**Complement Attribute:** for example: street_4
 
 
 This is the **Cutomer Configuration** screen:
