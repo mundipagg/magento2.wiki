@@ -54,7 +54,7 @@ Fill all following fields with your address field configuration
 **Complement Attribute:** for example: street_4
 
 
-This is the **Cutomer Configuration** screen:
+This is the **Customer Configuration** screen:
 
 
 ![General Configuration](https://i.imgur.com/0lYKa1M.png)
