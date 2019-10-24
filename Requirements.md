@@ -5,4 +5,5 @@
 
 ### Dependencies
 
-* `mundipagg/mundiapi` >= 1.0
+* `mundipagg/mundiapi`
+* `mundipagg/ecommerce-module-core`
