@@ -35,3 +35,5 @@
 6. Support
    - [[Opening a ticket]]
    - [[FAQ]]
+
+7. Recurrence API
