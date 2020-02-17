@@ -37,3 +37,4 @@
    - [[FAQ]]
 
 7. Recurrence API
+   - [[Collection]]
