@@ -36,5 +36,9 @@
    - [[Opening a ticket]]
    - [[FAQ]]
 
-7. Recurrence API
-   - [[Collection]]
+7. Recurrence
+   - Configuration
+       - [[Recurrence pdoucts]]
+       - [[Plan products]]
+   - Api
+       - [[Collection]]
