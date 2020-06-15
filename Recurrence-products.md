@@ -67,5 +67,5 @@ Para geração do token e utilizá-lo na autenticação com a nossa API, é nece
 
 A url utilizada será: http://domíniodasualoja/rest/default/V1/mundipagg/recurrence
 
-A collection está disponível no link: https://github.com/mundipagg/magento2/releases/tag/2.0.0-beta
+A collection está disponível no link: https://www.getpostman.com/collections/d9b2e96c1d6a04fcfe7d
 Nome: Magento.2.-.Collection.Recorrencia.Mundipagg
