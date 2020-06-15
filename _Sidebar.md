@@ -38,7 +38,7 @@
 
 7. Recurrence
    - Configuration
-       - [[Recurrence proucts]]
+       - [[Recurrence products]]
        - [[Plan products]]
    - Api
        - [[Collection]]
