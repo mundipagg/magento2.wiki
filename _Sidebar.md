@@ -4,13 +4,13 @@
    - [[Features]]
    - [[Roadmap]]
 
-2. Installation 
+1. Installation 
    - [[Requirements]]
    - [[Module installation]]
    - [[Setup webhooks]]
    - [[Setup development environment]]
 
-3. Module configuration
+1. Module configuration
    - [[General settings]]
    - [[Payment settings]]
    - [[Anti fraud settings]]
@@ -19,10 +19,10 @@
    - [[Installment settings]]
    - [[Customer configuration]]
 
-4. Order management
+1. Order management
    - [[Captures and Refunds]]
 
-5. Customer area
+1. Customer area
    - [[Buy with 'boleto']]
    - [[Buy with credit card]]
    - [[Buy with credit card and 'boleto']]
@@ -32,11 +32,14 @@
        - [[Using a saved credit card]]
        - [[Removing a saved credit card]]
 
-6. Support
+1. Payment Split (Market Place support)
+    - [[Workflow and Infrastructure]]
+
+1. Support
    - [[Opening a ticket]]
    - [[FAQ]]
 
-7. Recurrence
+1. Recurrence
    - Configuration
        - [[Recurrence products]]
        - [[Plan products]]
