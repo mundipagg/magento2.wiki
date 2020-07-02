@@ -1,4 +1,20 @@
 ## Workflow
+
+**Description**
+There are two main workflows on market place integration
+
+* Recipient creation
+
+Our module is triggered every time a customer is authorized as a vendor on [Webkul market place plugin](https://store.webkul.com/magento2-multi-vendor-marketplace.html) and sends a request to our module's api that is responsible for create a recipient on Mundipagg's api.
+
+
+* Splitting payments
+
+On order creation our module check if there is a vendor's product in user's cart then get split data from stored data.
+
+
+**Workflow chart**
+
 ![Workflow](https://imgur.com/oyMKrez.png)
 
 ## Infrastructure
