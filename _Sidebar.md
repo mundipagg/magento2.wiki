@@ -32,7 +32,7 @@
        - [[Using a saved credit card]]
        - [[Removing a saved credit card]]
 
-1. Payment Split (Market Place support)
+1. Payment Split (Market Place support) [In development]
     - [[Workflow and Infrastructure]]
 
 1. Support
