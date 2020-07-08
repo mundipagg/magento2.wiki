@@ -21,4 +21,6 @@ On order creation our module check if there is a vendor's product in user's cart
 
 **Module api's endpoints**
 
+- Create recipient
+- Get recipient data
 
