@@ -33,7 +33,7 @@
        - [[Removing a saved credit card]]
 
 1. Payment Split (Market Place support) [In development]
-    - [[Requirements]]
+    - [[Payment split requirements]]
     - [[Workflow and Infrastructure]]
 
 1. Support
