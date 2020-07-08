@@ -15,7 +15,7 @@ On order creation our module check if there is a vendor's product in user's cart
 
 **Workflow charts**
 
-![Magento 2 Market Place](https://imgur.com/dTXNCRk.png)
+![Magento 2 Market Place](https://imgur.com/undefined.png)
 
 ![Workflow](https://imgur.com/oyMKrez.png)
 
