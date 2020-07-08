@@ -13,7 +13,9 @@ Our module is triggered every time a customer is authorized as a vendor on [Webk
 On order creation our module check if there is a vendor's product in user's cart then get split data from stored data.
 
 
-**Workflow chart**
+**Workflow charts**
+
+![Magento 2 Market Place](https://imgur.com/dTXNCRk.png)
 
 ![Workflow](https://imgur.com/oyMKrez.png)
 
@@ -22,5 +24,6 @@ On order creation our module check if there is a vendor's product in user's cart
 **Module api's endpoints**
 
 - Create recipient
-- Get recipient data
+- Get recipient
+- Get split data
 
