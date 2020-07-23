@@ -21,6 +21,7 @@ On order creation our module check if there is a vendor's product in user's cart
 
 ![Vendor registration](https://imgur.com/OmAti0A.png)
 
+![Order creation](https://imgur.com/RQLwu3Z.png)
 
 ## Infrastructure
 
