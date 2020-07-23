@@ -19,6 +19,9 @@ On order creation our module check if there is a vendor's product in user's cart
 
 ![Workflow](https://imgur.com/oyMKrez.png)
 
+![Vendor registration](https://imgur.com/OmAti0A.png)
+
+
 ## Infrastructure
 
 **Module's api endpoints**
