@@ -41,6 +41,8 @@
        - [[Using a saved credit card]]
        - [[Removing a saved credit card]]
    - [[Pix]]
+   - **What is Pix?**
+   - **Workflow**
 
 1. Payment Split (Market Place support) [In development]
     - [[Payment split requirements]]
