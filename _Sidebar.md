@@ -30,7 +30,7 @@
        - [[Saving a credit card]]
        - [[Using a saved credit card]]
        - [[Removing a saved credit card]]
-   - [[Credit card plus boleto]]
+   - [[Credit card + boleto]]
    - **Wallet**
        - [[Saving a credit card]]
        - [[Using a saved credit card]]
