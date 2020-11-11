@@ -23,15 +23,24 @@
 1. Order management
    - [[Captures and Refunds]]
 
-1. Customer area
-   - [[Buy with 'boleto']]
-   - [[Buy with credit card]]
-   - [[Buy with credit card and 'boleto']]
-   - [[Buy with 2 credit cards]]
+1. Payment methods
+   - [[Boleto]]
+   - [[Credit card]]
    - **Wallet**
        - [[Saving a credit card]]
        - [[Using a saved credit card]]
        - [[Removing a saved credit card]]
+   - [[Credit card plus boleto]]
+   - **Wallet**
+       - [[Saving a credit card]]
+       - [[Using a saved credit card]]
+       - [[Removing a saved credit card]]
+   - [[2 credit cards]]
+   - **Wallet**
+       - [[Saving a credit card]]
+       - [[Using a saved credit card]]
+       - [[Removing a saved credit card]]
+   - [[Pix]]
 
 1. Payment Split (Market Place support) [In development]
     - [[Payment split requirements]]
