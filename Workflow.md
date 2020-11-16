@@ -6,5 +6,14 @@
 
 ![Checkout](https://imgur.com/k4c01IC.png)
 
+4. After the order creation, you will be redirected to a success page where you can see the following screen
+![](https://imgur.com/o6dk6Wq.png)
+
+5. Now you can scan the QR Code with your bank app and follow with the order payment
+
+
+**Attention!** The QR Code **expires** as was configured on the [Module's payment settings](https://github.com/mundipagg/magento2/wiki/Pix-settings)
+
 
 ## Possible statuses
+
