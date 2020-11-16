@@ -7,7 +7,7 @@
 ![Checkout](https://imgur.com/k4c01IC.png)
 
 4. After the order creation, you will be redirected to a success page where you can see the following screen
-![](https://imgur.com/o6dk6Wq.png)
+![](https://imgur.com/x3OzWtJ.png)
 
 5. Now you can scan the QR Code with your bank app and follow with the order payment
 
