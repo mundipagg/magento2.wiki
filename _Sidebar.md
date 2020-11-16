@@ -18,7 +18,7 @@
    - [['Boleto' settings]]
    - [[Credit card settings]]
    - [[Installment settings]]
-   - [[Payment method configuration]]
+   - [[Pix settings]]
    - [[Customer configuration]]
 
 1. Order management
