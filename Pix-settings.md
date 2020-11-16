@@ -5,7 +5,7 @@ You can access Mundipagg Magento Integration Module settings by clicking on **Mu
 
 ![Configuration](https://imgur.com/m4TtJNK.png)
 
-#### _General boleto settings_ section
+#### _General Pix settings_ section
 
 * _Enabled_: Enable/disable Pix Payment Method.
 * _Title_: The title of payment method, which will be showed on checkout form.
