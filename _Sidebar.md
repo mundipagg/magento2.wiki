@@ -18,6 +18,7 @@
    - [['Boleto' settings]]
    - [[Credit card settings]]
    - [[Installment settings]]
+   - [[Payment method configuration]]
    - [[Customer configuration]]
 
 1. Order management
@@ -41,7 +42,6 @@
        - [[Using a saved credit card]]
        - [[Removing a saved credit card]]
    - [[Pix]]
-       - [[Payment method configuration]]
        - [[Workflow]]
 
 1. Payment Split (Market Place support) [In development]
