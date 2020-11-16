@@ -13,5 +13,4 @@ You can access Mundipagg Magento Integration Module settings by clicking on **Mu
 * _Type_: The bank in which the boleto will be registered
 * _Instructions_: Instructions for the boleto
 * _Expirations Day_: Days of expiry of the boleto after generated.
-* _New Order Status_: 
-* _Sort Order_: 
+* _Sort Order_: The order which the boleto payment method will be shown among the other Mundipagg payment methods.
