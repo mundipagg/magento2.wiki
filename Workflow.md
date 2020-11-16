@@ -4,7 +4,7 @@
 
 ![](https://imgur.com/4h8fzpi.png)
 
-* You can choose between create or not Magetno orders if a transaction creation fails
+* You can [choose](https://github.com/mundipagg/magento2/wiki/Failed-payments) between create or not Magento orders if a transaction creation fails
 
 
 ### Transaction
