@@ -42,6 +42,7 @@
        - [[Using a saved credit card]]
        - [[Removing a saved credit card]]
    - [[Pix]]
+       - [[Creating orders]]
        - [[Workflow]]
 
 1. Payment Split (Market Place support) [In development]
