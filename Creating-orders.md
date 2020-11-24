@@ -4,10 +4,10 @@
 2. On the checkout screen, on Payment Information Section, select Mundipagg Pix payment method. 
 3. Placer order by clicking on the place order button
 
-![Checkout](https://imgur.com/k4c01IC.png)
+![Checkout](https://imgur.com/HdeXPjn.png)
 
 4. After the order creation, you will be redirected to a success page where you can see the following screen
-![](https://imgur.com/x3OzWtJ.png)
+![QrCode](https://imgur.com/NwuIjE5.png)
 
 5. Now you can scan the QR Code with your bank app and follow with the order payment
 
