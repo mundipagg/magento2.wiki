@@ -2,12 +2,18 @@
 
 Default Magento 2 rest api url: `rest/default/V1/`
 
+Some store don't use the defaul value:  `rest/V1/`
+
 Mundipagg's endpoint: `mundipagg/webhook`
 
 #### Example:
 Your store url: `https://www.your-store.com`
 
 Full url: `https://www.your-store.com/rest/default/V1/mundipagg/webhook`
+
+or
+
+Full url: `https://www.your-store.com/rest/V1/mundipagg/webhook`
 
 ## Events
 
