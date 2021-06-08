@@ -8,7 +8,7 @@ PATH PARAMS
 
 > charge_id* string
 
-- Charge code.
+- The charge id.
 
 
 ## Response example
