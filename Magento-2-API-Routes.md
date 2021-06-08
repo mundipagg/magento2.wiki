@@ -108,8 +108,8 @@ resources which can cause a time-out before the operation is completed."
             }
         },
         {
-            "method": "post",
-            "path":"/charge/cancel/ch_Oe5GmrAFDFloXKwB",
+            "method": "get",
+            "path":"/recurrence/product/1",
             "params": {}
         }
     ],
@@ -159,10 +159,10 @@ _Our API uses standard HTTP codes as response to indicate the success or failure
         "index": 2,
         "status": 401,
         "body": {
-             "message": "The consumer isn't authorized to access %resources.",
-             "parameters": {
-                 "resources": "Magento_Sales::sales"
-              }
+            "message": "Consumer is not authorized to access %resources",
+            "parameters": {
+                "resources": "Magento_Catalog::products"
+            }
         },
         "path": "/charge/cancel/ch_Oe5GmrAFDFloXKwB",
         "method": "post"
