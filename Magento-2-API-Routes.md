@@ -13,6 +13,7 @@ PATH PARAMS
 
 ## Response example
 
+_Our API uses standard HTTP codes as response to indicate the success or failure of a request._
 
 200 OK
 
@@ -107,9 +108,9 @@ resources which can cause a time-out before the operation is completed."
             }
         },
         {
-            "method":"get",
-            "path":"/recurrence/product/1",
-            "params":{}
+            "method": "post",
+            "path":"/charge/cancel/ch_Oe5GmrAFDFloXKwB",
+            "params": {}
         }
     ],
     "access_token":"p1u1mw44xndbrih363ck39oebktxo981"
@@ -120,6 +121,7 @@ resources which can cause a time-out before the operation is completed."
 
 ## Response Example
 
+_Our API uses standard HTTP codes as response to indicate the success or failure of a request._
 
 200 OK
 
@@ -155,12 +157,15 @@ resources which can cause a time-out before the operation is completed."
     },
     {
         "index": 2,
-        "status": 200,
+        "status": 401,
         "body": {
-            "message": "Subscription Product not found"
+                "message": "The consumer isn't authorized to access %resources.",
+                "parameters": {
+                    "resources": "Magento_Sales::sales"
+                }
         },
-        "path": "/recurrence/product/1",
-        "method": "get"
+        "path": "/charge/cancel/ch_Oe5GmrAFDFloXKwB",
+        "method": "post"
     }
 ]
 
