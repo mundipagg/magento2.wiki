@@ -2,11 +2,11 @@
 
 **[POST] `https://mystoreurl/rest/default/V1/mundipagg/charge/cancel/{charge_id}`**
 
-> This feature cancels a charge through an id (charge_id)
+- This feature cancels a charge through an id (charge_id)
 
-PATH PARAMS
+**PATH PARAMS**
 
-> charge_id* string
+1. charge_id* string
 
 - The charge id.
 
@@ -48,23 +48,24 @@ _Our API uses standard HTTP codes as response to indicate the success or failure
 
 **[POST] `http://mystoreurl/rest/default/V1/mundipagg/bulk `**
 
-> This feature executes multiple requests that are passed in the request body. It was initially designed to cancel multiple charges, but accepts other types of routes.
+- This feature executes multiple requests that are passed in the request body. It was initially designed to cancel multiple charges, but accepts other types of routes.
 
 BODY PARAMS
 
-> requests* array
+1. requests* array
 
 - Array of objects where each object contains the method of the request, the path of the route and the parameters of each route.
 
-> access_token string (opcional)
+2. access_token string (opcional)
 
 - Token for authenticating routes that are passed in the requests array.
 
-```sh
-"The maximum number of requests that can be sent within this route must be determined by the store's technical manager, taking 
-into account the processing limitations of the server used. This is because a large volume of requests will require more server 
-resources which can cause a time-out before the operation is completed."
-```
+
+
+> "The maximum number of requests that can be sent within this route must be determined by the store's technical manager, taking 
+> into account the processing limitations of the server used. This is because a large volume of requests will require more server 
+> resources which can cause a time-out before the operation is completed."
+
 
 
 ## Request example
