@@ -1,6 +1,6 @@
 # Route to cancel charge
 
-**[POST] `http://loja_cliente/rest/default/V1/mundipagg/charge/cancel/{charge_id}`**
+**[POST] `https://mystoreurl/rest/default/V1/mundipagg/charge/cancel/{charge_id}`**
 
 > This feature cancels a charge through an id (charge_id)
 
@@ -45,7 +45,7 @@ PATH PARAMS
 
 # Route to perform multiple requests
 
-**[POST] `http://loja_cliente/rest/default/V1/mundipagg/bulk `**
+**[POST] `http://mystoreurl/rest/default/V1/mundipagg/bulk `**
 
 > This feature executes multiple requests that are passed in the request body. It was initially designed to cancel multiple charges, but accepts other types of routes.
 
