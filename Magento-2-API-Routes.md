@@ -138,7 +138,7 @@ _Our API uses standard HTTP codes as response to indicate the success or failure
         "method": "post"
     },
     {
-        "index": 0,
+        "index": 1,
         "status": 200,
         "body": {
             "message": "Charge cancelada com sucesso"
@@ -147,7 +147,7 @@ _Our API uses standard HTTP codes as response to indicate the success or failure
         "method": "post"
     },
     {
-        "index": 1,
+        "index": 2,
         "status": 404,
         "body": {
             "message": "Product id: 2. It's not correct"
@@ -156,7 +156,7 @@ _Our API uses standard HTTP codes as response to indicate the success or failure
         "method": "post"
     },
     {
-        "index": 2,
+        "index": 3,
         "status": 401,
         "body": {
             "message": "Consumer is not authorized to access %resources",
@@ -164,8 +164,8 @@ _Our API uses standard HTTP codes as response to indicate the success or failure
                 "resources": "Magento_Catalog::products"
             }
         },
-        "path": "/charge/cancel/ch_Oe5GmrAFDFloXKwB",
-        "method": "post"
+        "path": "/recurrence/product/1",
+        "method": "get"
     }
 ]
 
