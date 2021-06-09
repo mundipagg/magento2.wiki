@@ -61,11 +61,13 @@ BODY PARAMS
 - Token for authenticating routes that are passed in the requests array.
 
 
+***
 
-> "The maximum number of requests that can be sent within this route must be determined by the store's technical manager, taking 
+> The maximum number of requests that can be sent within this route must be determined by the store's technical manager, taking 
 > into account the processing limitations of the server used. This is because a large volume of requests will require more server 
-> resources which can cause a time-out before the operation is completed."
+> resources which can cause a time-out before the operation is completed.
 
+***
 
 
 ## Request example
